@@ -147,7 +147,8 @@
             border: 1px solid #262626;
         }
 
-        .feature-card h3 {
+        .feature-card h2 {
+            font-size: 1.17rem;
             margin-top: 0;
             color: var(--accent);
         }
@@ -186,7 +187,7 @@
     <div class="container">
         <nav>
             <div class="logo">
-                <span>🧪 QUODO</span>
+                <span><span aria-hidden="true">🧪</span> QUODO</span>
                 <span class="canary-pill">Canary</span>
             </div>
             <div class="nav-links">
@@ -195,42 +196,44 @@
             </div>
         </nav>
 
-        <aside class="canary-banner" role="note" aria-label="Canary Environment Notice">
-            <strong>⚠️ Canary-First Rollout Environment:</strong> Quodo is Qozara Lab's permanent experimental proving
-            ground. New cross-app architectures are validated here by developers and early testers before graduating to
-            production apps (<a href="https://quozen.qozara.org" style="color: inherit; text-decoration: underline;">Quozen</a>
-            &amp; <a href="https://quomida.qozara.org" style="color: inherit; text-decoration: underline;">Quomida</a>).
-            By definition, Quodo is unstable and <strong>not intended for general end-user reliance</strong>.
-        </aside>
+        <main>
+            <aside class="canary-banner" role="note" aria-label="Canary Environment Notice">
+                <strong><span aria-hidden="true">⚠️</span> Canary-First Rollout Environment:</strong> Quodo is Qozara Lab's permanent experimental proving
+                ground. New cross-app architectures are validated here by developers and early testers before graduating to
+                production apps (<a href="https://quozen.qozara.org" style="color: inherit; text-decoration: underline;">Quozen</a>
+                &amp; <a href="https://quomida.qozara.org" style="color: inherit; text-decoration: underline;">Quomida</a>).
+                By definition, Quodo is unstable and <strong>not intended for general end-user reliance</strong>.
+            </aside>
 
-        <section class="hero">
-            <h1>Your Tasks. Your Agents. <br>Our Canary Lab.</h1>
-            <p>A full-stack local-first task manager built on RxDB, personal Google Sheets sync, Qozara Intelligence,
-                and Qozara's Bring-Your-Own-Agent (BYOA) bridge—engineered specifically to dogfood tomorrow's Qozara
-                capabilities safely in the open.</p>
-            <div class="actions">
-                <a href="https://app.quodo.qozara.org" class="btn">Launch Canary App</a>
-                <a href="https://github.com/qozara/quodo" class="btn btn-outline" target="_blank" rel="noopener noreferrer">View on GitHub</a>
-            </div>
-        </section>
+            <section class="hero">
+                <h1>Your Tasks. Your Agents. <br>Our Canary Lab.</h1>
+                <p>A full-stack local-first task manager built on RxDB, personal Google Sheets sync, Qozara Intelligence,
+                    and Qozara's Bring-Your-Own-Agent (BYOA) bridge—engineered specifically to dogfood tomorrow's Qozara
+                    capabilities safely in the open.</p>
+                <div class="actions">
+                    <a href="https://app.quodo.qozara.org" class="btn">Launch Canary App</a>
+                    <a href="https://github.com/qozara/quodo" class="btn btn-outline" target="_blank" rel="noopener noreferrer">View on GitHub</a>
+                </div>
+            </section>
 
-        <section class="features">
-            <div class="feature-card">
-                <h3>Canary-First Engineering</h3>
-                <p>Rather than shipping experimental protocols straight into production trackers, Qozara validates UX,
-                    schemas, and mobile edge cases inside Quodo first—protecting stable community tools from regressions.</p>
-            </div>
-            <div class="feature-card">
-                <h3>Bring-Your-Own-Agent (BYOA)</h3>
-                <p>Queue and complete tasks directly from Apple Intelligence Shortcuts on iOS, Google Gemini, ChatGPT,
-                    Claude, or WebMCP browsers—with local 1-tap draft review and zero server-side state.</p>
-            </div>
-            <div class="feature-card">
-                <h3>100% Qozara Shared Stack</h3>
-                <p>Exercises the exact same open-source building blocks used across Qozara: RxDB IndexedDB storage,
-                    personal Google Drive / Sheets sync, decoupled Google Auth, and resilient PWA updates.</p>
-            </div>
-        </section>
+            <section class="features">
+                <div class="feature-card">
+                    <h2>Canary-First Engineering</h2>
+                    <p>Rather than shipping experimental protocols straight into production trackers, Qozara validates UX,
+                        schemas, and mobile edge cases inside Quodo first—protecting stable community tools from regressions.</p>
+                </div>
+                <div class="feature-card">
+                    <h2>Bring-Your-Own-Agent (BYOA)</h2>
+                    <p>Queue and complete tasks directly from Apple Intelligence Shortcuts on iOS, Google Gemini, ChatGPT,
+                        Claude, or WebMCP browsers—with local 1-tap draft review and zero server-side state.</p>
+                </div>
+                <div class="feature-card">
+                    <h2>100% Qozara Shared Stack</h2>
+                    <p>Exercises the exact same open-source building blocks used across Qozara: RxDB IndexedDB storage,
+                        personal Google Drive / Sheets sync, decoupled Google Auth, and resilient PWA updates.</p>
+                </div>
+            </section>
+        </main>
 
         <footer>
             <div>&copy; 2026 Qozara &middot; Canary Research Environment</div>
