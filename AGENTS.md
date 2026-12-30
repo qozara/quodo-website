@@ -68,3 +68,10 @@ npm run build
 | Architecture Decision Records | `docs/adr/` |
 | OpenSpec Specifications (if initialized) | `openspec/` |
 | Package Manifest & Scripts | `package.json` |
+
+---
+
+## Infrastructure & DNS (`qozara/infra`)
+
+- This static GitHub Pages site's DNS records (`quodo.qozara.org`) are managed declaratively in `qozara/infra/stacks/quodo/`.
+- **Zero ClickOps:** Do not manually edit Cloudflare DNS records—open a PR in `qozara/infra/stacks/quodo/` for any domain or DNS change.
